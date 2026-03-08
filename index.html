@@ -1,0 +1,162 @@
+<html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>ارتباط با ما | Dook-Mode</title>
+
+  <!-- فونت فارسی گوگل -->
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600&amp;display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --accent:#34d1ff;          /* رنگ نئون لوگو و دکمه‌ها */
+      --glass-bg:rgba(255,255,255,.08);
+      --glass-border:rgba(255,255,255,.25);
+      --radius:1.6rem;
+    }
+
+    /* پس‌زمینه‌ی ستاره‌ای/عکس دلخواه */
+
+    body{
+      margin:0;
+      min-height:1dvh;
+      font-family:"Vazirmatn",sans-serif;
+      color:#000000;
+      display:grid;
+      place-content:center;
+      padding:1rem;
+      background:#041426 url("background.jpg") center/cover fixed; /* تصویر خودتو جایگزین کن */
+      overflow:hidden;
+    }
+    /* روشنایی بالای کارت، فقط تزئینی */
+    body::before{
+      content:"";
+      position:fixed;
+      top:-20%;
+      left:50%;
+      width:60vmax;
+      height:60vmax;
+      translate:-50% 0;
+      background:radial-gradient(closest-side at 50% 0%,rgba(8, 84, 107, 0.35),transparent 70%);
+      pointer-events:none;
+      filter:blur(120px);
+    }
+
+    /* کارت شیشه‌ای */
+    .card{
+      width:min(420px,90vw);
+      padding:2.8rem 2rem 2.4rem;
+      background:var(--glass-bg);
+      border:1px solid var(--glass-border);
+      border-radius:var(--radius);
+      backdrop-filter:blur(22px) saturate(150%);
+      -webkit-backdrop-filter:blur(22px) saturate(150%);
+      box-shadow:0 10px 40px rgba(0,0,0,.6);
+      text-align:center;
+    }
+
+    /* لوگو SVG */
+    .logo{
+      width:300px;
+      height:110px;
+      margin: auto 5px 20px ;
+      /* افکت نئون */
+
+    }
+
+    h1{
+      font-size:1.8rem;
+      margin:0 0 .25rem;
+      font-weight:600;
+    }
+    p.lead{margin:.25rem 0 1.6rem;font-size:.925rem;color:#000000;}
+
+    /* لیست آدرس و تلفن */
+    .info{font-size:1rem;line-height:1.9;color:#000000;}
+    .phone{
+      display:block;
+      color:#000000;
+      font-weight:600;
+      text-decoration:none;
+      margin:.3rem 0;
+    }
+
+    /* دکمه‌های شبکه‌اجتماعی */
+    .btn{
+      display:flex;align-items:center;justify-content:center;
+      gap:.5rem;
+      margin:.4rem 0;
+      padding:.7rem 1rem;
+      background:rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.18);
+      border-radius:calc(var(--radius)/1.8);
+      color:#282829;
+      font-size:.94rem;
+      text-decoration:none;
+      transition:.25s;
+    }
+    .btn:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);}
+    .btn svg{width:20px;height:20px;fill:var(--accent);flex-shrink:0;}
+
+    /* خط جداکننده گِرد شیشه‌ای */
+    .separator{
+      position:relative;margin:1.6rem 0;
+      height:1px;background:rgba(255,255,255,.15);
+    }
+    .separator::before{
+      content:"یا";
+      position:absolute;top:50%;left:50%;translate:-50% -50%;
+      background:var(--glass-bg);
+      padding:0 .6rem;border-radius:1rem;
+      font-size:.8rem;color:#000000;
+    }
+
+    /* واکنش‌گرا: فونت و فاصله‌ها کوچیک‌تر روی موبایل خیلی باریک */
+    @media(max-width:350px){
+      h1{font-size:1.5rem}
+      .btn{font-size:.85rem;padding:.6rem .9rem}
+    }
+       h1{
+  
+    font-size: 26px;
+    padding-bottom: 20px;
+   }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+
+    <!-- لوگوی SVG خودت رو همین‌جا بنداز (فایل logo.svg یا کد inline) -->
+    <img src="logo.png" alt="لوگو" class="logo">
+
+    <h1>مرکز آموزشی استاد عطایی شعبه ششم</h1>
+    <p class="lead">برای ارتباط با ما از روش‌های زیر استفاده کنید.</p>
+
+    <div class="info">
+      <p><strong>آدرس:</strong> هرات، درب عراق  </p>
+      <p>ابتدای سرک چهارسوق </p>
+    </div>
+
+      <div class="info">
+      <strong>تماس:</strong>
+      <a class="phone" href="tel:0790032100"> 0790032100 </a>
+    </div>
+
+
+    <div class="separator"></div>
+
+    <!-- دکمه فیسبوک -->
+    <a class="btn" href="https://www.facebook.com/OstadAtayeeLearningCenterSixthbranch" target="_blank" rel="noopener">
+      <!-- آیکن فیسبوک به‌صورت SVG -->
+      فیسبوک
+    </a>
+
+    <!-- دکمه تلگرام -->
+    <a class="btn" href="https://t.me/OstadAtayee_Sixthbranch" target="_blank" rel="noopener">
+      تلگرام
+    </a>
+
+  </div>
+
+
+</body></html>
